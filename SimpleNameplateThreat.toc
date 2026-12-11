@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: Simple Nameplate Threat
+## Notes: Target nameplate threat percentage
+## Version: 1.1.1
+## SavedVariables: SimpleNameplateThreatDB
+SimpleNameplateThreat.lua
